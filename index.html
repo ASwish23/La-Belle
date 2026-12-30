@@ -29,7 +29,7 @@
   <link rel="preconnect" href="https://images.unsplash.com" />
 
   <!-- Start downloading the first hero photo right away (largest element on the page) -->
-  <link rel="preload" as="image" href="images-salon/IMG_20255.jpg" imagesrcset="images-salon/IMG_20255-800.jpg 800w, images-salon/IMG_20255.jpg 1448w" imagesizes="100vw" fetchpriority="high" />
+  <link rel="preload" as="image" href="images-salon/IMG_20255.jpg" imagesrcset="images-salon/IMG_20255-800.jpg 800w, images-salon/IMG_20255.jpg 1448w" imagesizes="(max-width: 768px) 60vw, 100vw" fetchpriority="high" />
 
   <!-- Google Fonts -->
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
@@ -128,7 +128,7 @@
        HEADER
   ======================================== -->
   <header class="header" id="header">
-    <a href="index.html" class="logo" aria-label="La Belle — Home">
+    <a href="index.html" class="logo" aria-label="La Belle Nails &amp; Relaxation — Home">
       <span class="logo-title">La Belle</span>
       <span class="logo-subtitle">Nails &amp; Relaxation</span>
     </a>
@@ -148,6 +148,7 @@
   </header>
 
 
+  <main>
   <!-- ========================================
        HERO — Full-width Carousel
   ======================================== -->
@@ -161,7 +162,7 @@
           <img
             src="images-salon/IMG_20255.jpg"
             srcset="images-salon/IMG_20255-800.jpg 800w, images-salon/IMG_20255.jpg 1448w"
-            sizes="100vw"
+            sizes="(max-width: 768px) 60vw, 100vw"
             width="1448" height="1086"
             alt="La Belle salon lobby with the welcome heart wall, reception desk and polish bar"
             loading="eager"
@@ -174,7 +175,7 @@
           <img
             src="images-salon/IMG_20311.jpg"
             srcset="images-salon/IMG_20311-800.jpg 800w, images-salon/IMG_20311.jpg 1536w"
-            sizes="100vw"
+            sizes="(max-width: 768px) 60vw, 100vw"
             width="1536" height="1024"
             alt="La Belle welcome heart wall of blue and white flowers above the reception desk"
             loading="lazy"
@@ -186,7 +187,7 @@
           <img
             src="images-salon/IMG_20500.jpg"
             srcset="images-salon/IMG_20500-800.jpg 800w, images-salon/IMG_20500.jpg 1448w"
-            sizes="100vw"
+            sizes="(max-width: 768px) 60vw, 100vw"
             width="1448" height="1086"
             alt="Manicure stations in front of the La Belle polish bar wall"
             loading="lazy"
@@ -198,7 +199,7 @@
           <img
             src="images-salon/IMG_20555.jpg"
             srcset="images-salon/IMG_20555-800.jpg 800w, images-salon/IMG_20555.jpg 1423w"
-            sizes="100vw"
+            sizes="(max-width: 768px) 60vw, 100vw"
             width="1423" height="1086"
             alt="La Belle Nail Bar with a wall of nail polish colors and black leather chairs"
             loading="lazy"
@@ -210,7 +211,7 @@
           <img
             src="images-salon/IMG_20411.jpg"
             srcset="images-salon/IMG_20411-800.jpg 800w, images-salon/IMG_20411.jpg 1448w"
-            sizes="100vw"
+            sizes="(max-width: 768px) 60vw, 100vw"
             width="1448" height="1086"
             alt="Row of pedicure massage chairs leading to the salon entrance"
             loading="lazy"
@@ -224,7 +225,7 @@
       <div class="carousel-content">
         <h1 class="hero-title">
           <span class="hero-badge">Nail Salon &amp; Spa in Spring, TX</span>
-          Discover your oasis of<br />relaxation and beauty.
+          Discover your oasis of <br />relaxation and beauty.
         </h1>
         <div class="hero-divider" aria-hidden="true"></div>
         <p class="hero-subtitle">Unique experiences, impeccable care, and moments of true indulgence — crafted exclusively for you.</p>
@@ -687,6 +688,8 @@
     </div>
   </section>
 
+
+  </main>
 
   <!-- ========================================
        FOOTER
