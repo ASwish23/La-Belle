@@ -772,6 +772,40 @@ ul { list-style: none; }
 }
 
 /* =====================================================
+   VISIT US (index.html) — location, hours, FAQ
+===================================================== */
+.visit { background: var(--gray-bg); text-align: center; }
+.visit-intro { margin: 0 auto 2rem; }
+.visit-inner { max-width: 900px; margin: 0 auto; }
+.visit-link { border-bottom: 1px solid var(--gold); }
+.faq { max-width: 720px; margin: 3.5rem auto 0; text-align: left; }
+.faq-title {
+  font-size: 1.5rem;
+  color: var(--navy);
+  text-align: center;
+  margin-bottom: 1.25rem;
+}
+.faq-item { border-bottom: 1px solid var(--gray-border); }
+.faq-item summary {
+  padding: 1.1rem 0;
+  font-weight: 700;
+  color: var(--navy);
+  cursor: pointer;
+}
+.faq-item summary::marker { color: var(--gold); }
+.faq-item p {
+  padding: 0 0 1.25rem;
+  font-size: 0.95rem;
+  color: var(--text-body);
+  line-height: 1.8;
+}
+.faq-item p a { color: var(--navy); border-bottom: 1px solid var(--gold); }
+
+/* Service cards are link targets from the home page: clear the fixed header */
+.services-menu-grid .service-card { scroll-margin-top: calc(var(--header-h) + 1.5rem); }
+.service-note { display: block; font-size: 0.85rem; line-height: 1.6; }
+
+/* =====================================================
    SERVICES MENU GRID (services.html)
    Cards list wildly different numbers of options (3 to
    9+ items), so stretching every card to match the
@@ -1125,6 +1159,7 @@ ul { list-style: none; }
 
 .info-card-body { min-width: 0; }
 
+.info-card h3,
 .info-card h4 {
   font-size: 0.7rem;
   font-weight: 700;
@@ -1506,6 +1541,7 @@ a.contact-item:hover { color: var(--gold); }
 
   .info-cards { grid-template-columns: 1fr; max-width: 480px; margin: 1.5rem auto 0; }
   .info-card { padding: 1.5rem 1.4rem; gap: 1rem; }
+  .info-card h3,
   .info-card h4 { font-size: 0.68rem; letter-spacing: 2.5px; white-space: normal; }
   .info-card p { font-size: 0.92rem; }
   .info-day { font-size: 0.88rem; }

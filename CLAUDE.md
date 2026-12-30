@@ -14,12 +14,13 @@ Static marketing site for La Belle Nails & Relaxation, a nail salon and spa in S
 - `images/` — Local image assets (gallery/about)
 - `images-salon/` — Real salon photos for the home carousel; each has a full-size file plus a `-800.jpg` phone version used via `srcset`
 - `favicon.svg`, `robots.txt`, `sitemap.xml` — SEO/site files
+- `google47d46f0eec5d8adf.html` — Google Search Console ownership file. Not a page: never edit, rename or delete it, and keep it out of the sitemap.
 
 All five pages share the same header/nav and footer markup and load the same `style.css` and `script.js`. When editing shared components (header, footer, nav), update them consistently across all HTML files — there's no templating, so changes must be copy-pasted by hand. When adding a page, also add it to `sitemap.xml`.
 
-**Placeholder domain:** canonical links, Open Graph tags, the JSON-LD business data in `index.html`, `robots.txt` and `sitemap.xml` use `https://www.example.com`. Replace every occurrence with the real domain before launch.
+**Domain:** the live site is `https://www.labellenailsandrelaxation.com` (hosted on Vercel; the bare domain redirects to `www`). Canonical links, Open Graph tags, the JSON-LD business data in `index.html`, `robots.txt` and `sitemap.xml` all use it. Keep them on this exact `https://www.` form.
 
-**Business details (keep identical everywhere, incl. JSON-LD):** La Belle Nails & Relaxation, 440 Rayford Rd, Spring, TX 77386, +1 281-216-6471, Mon–Sat 09:00–19:00, Sun 11:00–17:00. No email address is published.
+**Business details (keep identical everywhere, incl. JSON-LD):** La Belle Nails & Relaxation, 440 Rayford Rd #130, Spring, TX 77386, +1 281-665-9677, Mon–Sat 09:00–19:00, Sun 11:00–17:00. No email address is published.
 
 **Reviews (home page carousel):** only real Google reviews, copied word for word (keep the client's own spelling; a trailing "…" marks text Google truncated). Show first name + last initial, no dates (they go stale). Never invent or polish reviews, and don't add Review/AggregateRating schema for them (Google ignores self-hosted reviews on a business's own site). Carousel logic is in `script.js`, REVIEWS CAROUSEL.
 
